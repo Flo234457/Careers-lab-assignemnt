@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flourish Olushola | Software Engineering Portfolio</title>
+<meta name="claude:search" content="Personal professional portfolio website for Flourish Olushola, a first-year Immersive Software Engineering student at the University of Limerick. Sections cover About me, values, lessons from industry speakers, Career Connect, community activity, development this year and future goals. Pastel pink cherry-blossom pixel-art style on a cream background.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fdf5ea;--card:#fffaf3;--ink:#173d4f;--muted:#4a6674;--pink:#f7d6e4;--pink2:#e8739f;--sky:#dff0fa;--line:#e9dccb;--bar:#173d4f;--barink:#fffaf3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f2430;--card:#162f3d;--ink:#fdf1e6;--muted:#b9cdd6;--pink:#4a2a3b;--pink2:#f59bc0;--sky:#1d4256;--line:#27485a;--bar:#0a1820;--barink:#fdf1e6;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f2430;--card:#162f3d;--ink:#fdf1e6;--muted:#b9cdd6;--pink:#4a2a3b;--pink2:#f59bc0;--sky:#1d4256;--line:#27485a;--bar:#0a1820;--barink:#fdf1e6;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 Inter,system-ui,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink2);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;background:var(--ink);color:var(--bg);padding:8px 14px;z-index:99}.skip:focus{left:8px;top:8px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);padding:12px clamp(16px,3vw,40px);display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;text-decoration:none}
+.logo{width:48px;height:48px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:1.4rem}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{text-decoration:none;font-weight:500;padding:9px 16px;border-radius:999px;font-size:.95rem}
+nav a:hover,nav a.on{background:var(--pink)}
+main{padding:0 clamp(16px,3vw,40px) 40px;max-width:1280px;margin:auto}
+.hero{display:grid;grid-template-columns:1fr 1fr;border-radius:48px;overflow:hidden;background:linear-gradient(90deg,var(--sky) 50%,var(--pink));margin-top:12px;align-items:center}
+.blossom-scene{position:relative;align-self:start;display:grid;place-items:center;overflow:hidden;background:var(--sky);min-height:340px}
+.blossom-tree{display:block;width:100%;height:clamp(13rem,55cqi,23rem);object-fit:cover;object-position:center 56%}
+.falling-petal{position:absolute;top:-1rem;width:.55rem;height:.4rem;background:#d78aa9;clip-path:polygon(0 25%,25% 25%,25% 0,100% 0,100% 75%,75% 75%,75% 100%,0 100%);pointer-events:none;animation:fall linear infinite}
+@keyframes fall{0%{opacity:0;transform:translate(0,0) rotate(0deg)}18%{opacity:.65}82%{opacity:.65}100%{opacity:0;transform:translate(3rem,40rem) rotate(210deg)}}
+.intro{background:var(--card);border-radius:36px;margin:48px;padding:40px}
+.eyebrow{color:var(--muted);font-weight:500;margin:0 0 6px}
+.namerow{display:flex;gap:20px;justify-content:space-between;align-items:flex-start}
+.intro h1{font-size:clamp(2.8rem,6vw,5rem);font-weight:800}
+.photo{width:clamp(110px,14vw,190px);aspect-ratio:1/1.1;border-radius:20px;object-fit:cover;background:var(--pink);flex:none;display:grid;place-items:center;font-size:.8rem;text-align:center;color:var(--muted);border:2px dashed var(--pink2)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}.btn:hover{background:var(--pink);color:var(--ink);border-color:var(--pink)}
+section{padding-top:72px}
+.tag{display:inline-block;background:var(--pink);padding:4px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:12px}
+h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;margin-bottom:8px}
+.lead{color:var(--muted);max-width:70ch;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:26px}
+.card h3{font-size:1.4rem;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:12px 0 0;list-style:none}
+.chips li{background:var(--pink);padding:5px 14px;border-radius:999px;font-weight:500;font-size:.92rem}
+.grp{font-size:1.6rem;margin:36px 0 14px}
+.card .rl{display:inline-block;margin-top:8px;font-weight:600}
+.card .chips{margin-top:0}
+.eg{margin-top:14px;background:var(--pink);border-radius:18px;padding:14px;font-size:.93rem}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
+.sub{color:var(--muted);font-weight:500;margin:-4px 0 12px}
+.card p strong{color:var(--pink2)}
+.ev{margin-top:14px;border:2px dashed var(--pink2);border-radius:18px;padding:14px;font-size:.9rem;color:var(--muted)}
+.evidence-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.evidence-gallery img{display:block;width:100%;height:220px;object-fit:cover;border-radius:12px}
+.sit dt{font-weight:600;color:var(--pink2);margin-top:10px}.sit dd{margin:0}
+ol.goals{padding-left:1.2rem}
+footer{background:var(--bar);color:var(--barink);padding:40px clamp(16px,3vw,40px)}
+footer .in{max-width:1280px;margin:auto;display:grid;gap:24px}
+footer h2{font-size:1.5rem}footer p{font-size:.92rem;opacity:.9;margin:6px 0}
+@media(max-width:860px){.hero{grid-template-columns:1fr;border-radius:32px}.intro{margin:16px;padding:24px}.blossom-scene{min-height:240px;max-height:300px}}
+@media(prefers-reduced-motion:reduce){.falling-petal{display:none}}
+@media print{header{display:none}.hero{background:none}section{break-inside:avoid;padding-top:28px}body{font-size:11pt}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#home"><span class="logo" aria-hidden="true">🌸</span>Flourish Olushola</a>
+  <nav aria-label="Main">
+    <a href="#home" class="on">Home</a><a href="#learn-more">Learn More</a><a href="#learning-from-others">Learning From Others</a><a href="#career-connect">Industry Engagement</a><a href="#beyond">Community</a><a href="#development">Development</a><a href="#next">What’s Next</a>
+  </nav>
+</header>
+<main id="main">
+
+<section id="home" style="padding-top:0">
+  <div class="hero">
+    <div class="blossom-scene" role="img" aria-label="Cherry blossom tree with falling petals">
+      <img class="blossom-tree" src="https://raw.githubusercontent.com/Flo234457/My-Portfolio/main/src/assets/cherry-blossom.png" width="1254" height="1254" alt="">
+      <span class="falling-petal" style="left:3%;animation-delay:0s;animation-duration:14s"></span><span class="falling-petal" style="left:5%;animation-delay:-2.7s;animation-duration:16s"></span><span class="falling-petal" style="left:10%;animation-delay:-5.4s;animation-duration:18s"></span><span class="falling-petal" style="left:14%;animation-delay:-8.1s;animation-duration:20s"></span><span class="falling-petal" style="left:19%;animation-delay:-10.8s;animation-duration:14s"></span><span class="falling-petal" style="left:24%;animation-delay:-13.5s;animation-duration:16s"></span><span class="falling-petal" style="left:30%;animation-delay:-16.2s;animation-duration:18s"></span><span class="falling-petal" style="left:35%;animation-delay:-18.9s;animation-duration:20s"></span><span class="falling-petal" style="left:40%;animation-delay:-21.6s;animation-duration:14s"></span><span class="falling-petal" style="left:44%;animation-delay:-24.3s;animation-duration:16s"></span><span class="falling-petal" style="left:49%;animation-delay:-27s;animation-duration:18s"></span><span class="falling-petal" style="left:53%;animation-delay:-29.7s;animation-duration:20s"></span><span class="falling-petal" style="left:59%;animation-delay:-32.4s;animation-duration:14s"></span><span class="falling-petal" style="left:63%;animation-delay:-35.1s;animation-duration:16s"></span><span class="falling-petal" style="left:68%;animation-delay:-37.8s;animation-duration:18s"></span><span class="falling-petal" style="left:74%;animation-delay:-40.5s;animation-duration:20s"></span><span class="falling-petal" style="left:79%;animation-delay:-43.2s;animation-duration:14s"></span><span class="falling-petal" style="left:84%;animation-delay:-45.9s;animation-duration:16s"></span><span class="falling-petal" style="left:89%;animation-delay:-48.6s;animation-duration:18s"></span><span class="falling-petal" style="left:94%;animation-delay:-51.3s;animation-duration:20s"></span>
+    </div>
+    <div class="intro">
+      <div class="namerow">
+        <div><p class="eyebrow">Software engineering student</p><h1>Flourish Olushola</h1></div>
+        <img class="photo" style="border:0" src="profile-photo.png" width="184" height="192" alt="Flourish Olushola, wearing a peach headband and pink top">
+      </div>
+      <p>I’m currently a 1st year Immersive Software Engineering student at the University of Limerick with experience in programming, web development, and DevOps. I’m passionate about leveraging technology to solve real-world problems and the intersection between software applications and social impact. I enjoy building software, exploring new technologies, and turning ideas into practical solutions.</p>
+      <ul class="chips" aria-label="Top skills"><li>Java</li><li>Python</li><li>JavaScript</li><li>React</li><li>Supabase</li><li>AWS</li><li>Docker</li></ul>
+      <p><strong>Career interests:</strong> Forward Deployed Engineering, working directly with customers to solve real-world business problems through technical solutions.</p>
+      <div class="btns">
+        <a class="btn p" href="https://www.linkedin.com/in/flourisholushola/" rel="noopener">LinkedIn profile</a>
+        <a class="btn" href="/_blob/f204fe6b057e597b234f7fb111914f16" target="_blank" rel="noopener">View CV (PDF)</a>
+        <a class="btn" href="mailto:temitopeflourish4@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Flo234457" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+  <h2 class="grp">Key skills</h2>
+  <div class="grid">
+    <article class="card"><h3>Languages</h3><ul class="chips"><li>Java</li><li>Python</li><li>C</li><li>SQL</li><li>JavaScript</li></ul></article>
+    <article class="card"><h3>Frontend development</h3><ul class="chips"><li>React</li><li>Tailwind CSS</li><li>Astro</li><li>HTML</li><li>CSS</li></ul></article>
+    <article class="card"><h3>Backend &amp; database</h3><ul class="chips"><li>Supabase</li><li>PostgreSQL</li><li>REST APIs</li></ul></article>
+    <article class="card"><h3>DevOps &amp; cloud</h3><ul class="chips"><li>AWS</li><li>Docker</li><li>Vercel</li><li>GitHub Actions</li><li>Vite</li><li>GitHub CLI</li><li>Supabase CLI</li></ul></article>
+    <article class="card"><h3>Software engineering</h3><ul class="chips"><li>OOP</li><li>Concurrency</li></ul></article>
+  </div>
+  <h2 class="grp">Highlighted projects</h2>
+  <div class="grid">
+    <article class="card"><h3>Dagba</h3><p>A smart, automated system that helps new growers take care of plants with built-in sensing and control. Built using an Arduino microcontroller in C++ for functionality and HTML for displaying information.</p><ul class="chips"><li>C++</li><li>Arduino</li><li>HTML</li></ul></article>
+    <article class="card"><h3>Whistleblower</h3><p>An app for women who are experiencing, or at risk of experiencing, gender-based violence. Built using block coding and Thunkable.</p><ul class="chips"><li>Thunkable</li><li>Block coding</li></ul></article>
+    <article class="card"><h3>BookMarks</h3><p>An online book shelving application built in Astro with YAML config, deployed on AWS, with authentication and databases in Supabase.</p><ul class="chips"><li>Astro</li><li>AWS</li><li>Supabase</li></ul><a class="rl" href="https://github.com/Flo234457/BookMarks" rel="noopener">View repo</a></article>
+    <article class="card"><h3>Portfolio CMS</h3><p>A custom React CMS for my portfolio. Its private Dev Mode lets me edit and publish site content, with Supabase storing the portfolio data. I built the React editing experience, the draft and publish workflow, and the Supabase-backed content and media storage.</p><ul class="chips"><li>React</li><li>Supabase</li></ul><a class="rl" href="https://github.com/Flo234457/My-Portfolio" rel="noopener">View repo</a></article>
+  </div>
+  <p id="cv" class="card"><strong>CV / résumé:</strong> <a class="rl" href="/_blob/f204fe6b057e597b234f7fb111914f16" target="_blank" rel="noopener">Open Flourish Olushola’s CV (PDF)</a></p>
+</section>
+
+<section id="learn-more">
+  <span class="tag">Learn More</span><h2>Who I am and what I value</h2>
+  <p class="lead">Depending on the situation, I have different values as a software engineer.</p>
+  <h3 class="grp">When building with others</h3>
+  <div class="grid">
+    <article class="card"><h3>Inclusivity</h3><p>I believe everyone has something to offer, from the brightest engineer to the newbie. When working in a team on projects, I ensure that everyone is actively contributing, and work is delegated fairly based on skill level and interest. A successful project to me is one where each team member can feel proud of their part in the final product, which allows each member to defend it to others.</p><p class="eg"><strong>Example:</strong> When working on the first ISE group project, some team members were shy. During team meetings I always asked everyone to share a thought so that everyone was heard, and tasks were always delegated equally.</p></article>
+    <article class="card"><h3>Communication that flows both ways</h3><p>A team where instructions aren’t just given, but space is also created for asking questions, giving feedback and intrapreneurship. I love work environments that foster trust via strong team communication, where people are convinced to work, not told to work.</p><p class="eg"><strong>Example:</strong> While working on the Robocode community, tasks were spread across various departments. I made sure no one worked in isolation and that the team was always kept up to speed on what everyone else was doing.</p></article>
+    <article class="card"><h3>Accountability</h3><p>Holding myself and others accountable builds trust among teammates and lets issues within projects surface early. Any bugs, errors, misinterpretations, delays or lack of delivery are communicated truthfully and honestly.</p><p class="eg"><strong>Example:</strong> When I pushed faulty code while working on the front-end design for Roboware, I admitted that I hadn’t read the README properly and had ignored important build instructions. I apologised and did better.</p></article>
+  </div>
+  <h3 class="grp">When building on my own</h3>
+  <div class="grid">
+    <article class="card"><h3>Continuous learning</h3><p>Building projects to learn new tools, languages and concepts whilst still enforcing fundamentals. Constantly asking why and figuring out the best possible way to implement a solution.</p></article>
+    <article class="card"><h3>Responsible AI use</h3><p>Using AI as a tool rather than a crutch. Building with AI means debugging code, refining complex code and assisting with project restructures. At the end of the day, I make the decisions and implement any solutions, not the AI tool.</p></article>
+    <article class="card"><h3>Competency</h3><p>Writing good code that solves the problem well: applying software engineering principles such as KISS, writing readable code, having a strong DevOps culture and meeting pre-decided project requirements.</p></article>
+  </div>
+  <h3 class="grp">My ideal role</h3>
+  <article class="card"><h3>Forward Deployed Engineer</h3><p>I would love to work directly with customers to solve real-world business problems by designing, building, integrating, and deploying technical solutions. I enjoy knowing why I’m building something, who I’m building it for and whether it actually solves their problem.</p></article>
+</section>
+
+<section id="learning-from-others">
+  <span class="tag">Learning From Others</span><h2>What I learned from industry voices</h2>
+  <div class="grid two">
+    <article class="card"><h3>Brian Flynn</h3><p class="sub">Competitive advantage in technology</p><p><strong>Key messages.</strong> Lasting profitability depends on barriers to entry that make it hard for competitors to match a business. Brian illustrated this with Zooplus as a case study: loyal repeat customers reduced the need for marketing, while a larger, busier delivery network lowered the cost per order.</p><p><strong>What surprised or challenged me.</strong> What challenged my thinking was how much harder it is than ever to find a niche that competitors can’t easily copy.</p><p><strong>Impact on my career.</strong> For a startup, the takeaway is to ask what would make its advantage hard to copy as the business grows. I want to ask that question of my own projects, and in a customer-facing role like Forward Deployed Engineering it reminds me that understanding why customers stay matters as much as the code.</p><div class="ev evidence-gallery" aria-label="Evidence from Brian Flynn's guest talk"><img src="brian-flynn-talk.png" alt="Brian Flynn speaking during the Shannonside Capital ISE guest talk"><img src="brian-flynn-residency.png" alt="Slide about the Shannonside residency during Brian Flynn's guest talk"></div></article>
+    <article class="card"><h3>Gillian Place</h3><p class="sub">Career paths, project management and good teamwork</p><p><strong>Key messages.</strong> Gillian opened with a brief history of her career journey and gave advice on picking the right job around big life events. She showed how to approach a project as a quality triangle of scope, cost and time, and shared tips on navigating life and career, working with people, and surrounding ourselves with people who will always support us.</p><p><strong>What surprised or challenged me.</strong> I was most surprised by Gillian’s career trajectory and her ability not only to find opportunities but to take them despite the risk.</p><p><strong>Impact on my career.</strong> The quality triangle gives me a practical way to think about trade-offs in team projects like Roboware, and the same trade-offs sit behind any customer work. Her story encourages me to take well-judged risks when opportunities appear.</p><div class="ev evidence-gallery" aria-label="Evidence from Gillian Place's talk"><img src="gillian-place-talk.png" alt="Gillian Place speaking during a guest talk"><img src="gillian-place-activity.png" alt="Students taking part in a group activity during Gillian Place's talk"></div></article>
+    <article class="card"><h3>Birgit Penzenstadler</h3><p class="sub">Mindfulness and ethical software engineering</p><p><strong>Key messages.</strong> Birgit spoke about mindfulness as part of software engineering and shared her work in sustainable software engineering. She also described her research and work around the globe and how those experiences shaped her.</p><p><strong>What surprised or challenged me.</strong> I was inspired by her well-rounded approach. She reminded me that life goes beyond the corporate climb, and that to become a better software engineer I should pursue interests beyond the scope of my course.</p><p><strong>Impact on my career.</strong> I want to keep building outside my coursework and to think about the people and planet my software affects. That fits my interest in using technology for social impact, as in Whistleblower.</p><div class="ev evidence-gallery" aria-label="Evidence from Birgit Penzenstadler's talk"><img src="birgit-penzenstadler-talk.png" alt="Birgit Penzenstadler speaking to students during a guest talk"></div></article>
+    <article class="card"><h3>Eoin O’Brien</h3><p class="sub">His startup journey</p><p><strong>Key messages.</strong> Eoin gave an inspirational talk about his startup journey, with advice on acquiring funding, working as a team, and dealing with unforeseen circumstances such as Covid.</p><p><strong>What surprised or challenged me.</strong> It was inspiring to hear about his ambition, tenacity and extreme dedication. His talk reminded me of the hard work it really takes to be successful in the field of computer science.</p><p><strong>Impact on my career.</strong> Whether I end up in a startup or working with customers, unforeseen circumstances will happen. I want to build the habit of planning for them and keep going when plans change, as Eoin did during Covid.</p><div class="ev evidence-gallery" aria-label="Evidence from Eoin O'Brien's talk"><img src="eoin-obrien-talk.png" alt="Eoin O’Brien speaking during his Problems, Pivots, Profits guest talk"></div></article>
+  </div>
+</section>
+
+<section id="career-connect">
+  <span class="tag">Dell STEM Aspire</span><h2>Professional and Industry Engagement</h2>
+  <div class="grid two">
+    <article class="card"><h3>Dell Technologies STEM Aspire</h3><p>I applied and got into the Dell Technologies STEM Aspire programme. STEM students across Ireland are paired with a Dell employee in their field of study, where we can build projects together, gain career advice and seek connections.</p><p>I joined the programme in late October and have had weekly sessions with my mentor, where we have spoken about problem solving in the workplace, engaging in skill-enhancing programmes and advice on career progression.</p></article>
+    <div class="ev evidence-gallery" aria-label="STEM Aspire learning evidence"><img src="stem-aspire-problem-solving.png" alt="STEM Aspire slide about developing an engineering mindset and problem solving"><img src="stem-aspire-student-programs.png" alt="STEM Aspire slide listing student technology programmes"></div>
+    <article class="card"><h3>On-site event at Dell Limerick</h3><p>On 17 November I attended an on-site event where I toured the Dell Limerick campus, including their AI-driven customer solutions centre. It gave me a snapshot of the cutting-edge AI-driven solutions in healthcare, manufacturing and cybersecurity that Dell provides computing for.</p><p>During the event I also attended an AI workshop hosted by a Dell graduate employee. He spoke about how AI generates content, prompt engineering and the importance of writing good prompts, and how AI is trained.</p></article>
+    <div class="ev evidence-gallery" aria-label="Photos from the Dell Limerick on-site event"><img src="dell-customer-solutions-centers.jpeg" alt="Customer Solution Centers display at Dell Technologies"><img src="dell-healthcare.png" alt="Dell healthcare innovation lab display"><img src="dell-ai-use-cases.png" alt="Students discussing AI use cases during the Dell visit"><img src="dell-physical-ai.png" alt="Physical AI robot demonstration at Dell"><img src="dell-entrance.png" alt="Dell Technologies Limerick entrance"></div>
+    <article class="card"><h3>Why this matters for my residency</h3><p>Dell is an ISE partner, so being part of this programme not only gives me a wide web of connections but also a leg up when applying for residencies.</p></article>
+    <article class="card"><h3>My next actions</h3><p>The mentorship programme ends in April, when I will graduate from it. I am aiming to complete the mentoring actions below by then.</p><ul><li>Keep up my weekly mentor sessions until I graduate from the programme in April, and use them to ask for feedback on my CV and portfolio and advice on applying for residencies.</li><li>Build a project with my mentor before April, applying what we discuss on workplace problem solving and career progression.</li><li>Take part in the skill-enhancing programmes my mentor has pointed me towards before the programme ends.</li><li>Apply the prompt engineering lessons from the AI workshop to how I use AI in my own projects, keeping to my value of using AI as a tool and not a crutch.</li><li>Connect on LinkedIn with the people I met at Dell and keep those relationships active.</li><li>Apply to Dell for a residency when applications open, as Dell is an ISE partner.</li></ul></article>
+  </div>
+</section>
+
+<section id="beyond">
+  <span class="tag">Beyond the Classroom</span><h2>Contribution to Community</h2>
+  <div class="grid two">
+    <article class="card"><h3>Novas charity bake sale</h3><p class="sub">Fundraising for a homelessness charity</p><p>I had the idea to organise a Christmas bake sale for charity. I enlisted the help of Skye, the third-year class rep, who had done something similar in past years. We got in contact with Novas, a homelessness charity, and within three days Skye and I had made posters, got bakers to sign up and advertised the bake sale for 2 December.</p><p>I am proud to say that we raised €900 for Novas, and we were sent a letter of appreciation from them.</p><div class="ev evidence-gallery" aria-label="Evidence from the Novas charity bake sale"><img src="novas-thank-you-letter.png" alt="Thank-you letter from Novas acknowledging the €900 donation"><img src="novas-bake-sale.png" alt="Flourish and a teammate wearing Santa hats during the charity bake sale"></div></article>
+    <article class="card"><h3>ISE first-year class rep</h3><p class="sub">Representing and connecting my class</p><p>Earlier in the year I was elected class rep, and I have taken the role very seriously: representing the class with lecturers, facilitating class bonding events and relaying concerns and opinions to lecturers.</p><p>I noticed a huge interest in music amongst the group, so I organised a class karaoke event, which was a huge success. Ethan, the other class rep, and I organised a PowerPoint night, and to celebrate the end of semester 1 I organised an ISE first-year dinner at ACES. This was all voluntary, and I was glad to see friendships and memories formed through these events.</p><div class="ev evidence-gallery" aria-label="Evidence from class representative activities"><img src="class-rep-dinner.png" alt="Class representatives and classmates taking a group photo at dinner"><img src="class-rep-dinner-group.png" alt="Classmates gathered together at a class dinner"><img src="class-rep-group-work.png" alt="Classmates working together at tables"><img src="class-rep-music.png" alt="Students performing music together at a class event"><img src="class-rep-event.png" alt="Classmates taking part in a lively class event"><img src="class-rep-music-group.png" alt="Students and musicians at a class music event"><img src="class-rep-dinner-event.png" alt="Classmates gathered for a group dinner"></div></article>
+    <article class="card"><h3>Robocode committee</h3><p class="sub">Building Roboware for a programming competition</p><p>Chris, our Java lecturer, commissioned us to run a programming competition called Robocode. I volunteered to join the committee and worked on the front-end design of the web server that runs the event.</p><p>Alongside the other committee members, we designed Roboware, a system that lets us run competitions programmatically while still making it a fun and exciting event. The competition takes place at the end of block 2, and I’m sure it will be a success.</p><div class="ev evidence-gallery" aria-label="Evidence from the Robocode committee project"><img src="robocode-leaderboard.png" alt="Robocode leaderboard showing tournament results"><img src="robocode-tournament-bracket.png" alt="Robocode tournament bracket showing completed matches"></div></article>
+    </div>
+  <h3 class="grp">Societies and hobbies</h3>
+  <div class="grid two">
+    <article class="card"><h3>Fashion society</h3><p>I joined the fashion society because I have a huge interest in clothes, specifically thrifting, crafts and jewellery making. I have taken part in activities such as tote bag making, an indie thrift flip night and a chunky bracelet making night.</p><div class="ev evidence-gallery" aria-label="Evidence from fashion society activities"><img src="fashion-stud-work.png" alt="Fashion society member working on a garment with studs and eyelets"><img src="fashion-workshop.png" alt="Fashion society members decorating clothing together"><img src="fashion-tote-bags.png" alt="Fashion society members showing decorated tote bags and fabric projects"></div></article>
+    <article class="card"><h3>Hip-hop dance</h3><p>Hip-hop dancing is a completely new hobby I picked up when I started university. I joined as a way to connect with my physical body and improve my balance, flexibility and flow. I have tried many styles, including commercial dancing, crumping and heels.</p><div class="ev evidence-gallery" aria-label="Evidence from hip-hop dance activities"><img src="hip-hop-dance.png" alt="Flourish and two dancers performing a hip-hop routine in a dance studio"></div></article>
+    <article class="card"><h3>Baking</h3><p>I love baking. I organised the bake sale to put my skills to good use, and I post my cupcakes on social media.</p><div class="ev evidence-gallery" aria-label="Evidence of baking"><img src="baking-cupcakes-roses.png" alt="Cupcakes decorated with cream frosting and pink and green flowers"><img src="baking-cupcakes-pink.png" alt="Cupcakes decorated with pink and red piped frosting"></div></article>
+    <article class="card"><h3>UL Outdoor Pursuits Club</h3><p>I love nature and hiking, so I joined the UL Outdoor Pursuits Club. Not only do I get access to UL’s climbing wall, but I take part in weekly hikes and some social runs, although I’m a terrible runner.</p><div class="ev evidence-gallery" aria-label="Evidence from UL Outdoor Pursuits Club activities"><img src="outdoor-pursuits-climbing.png" alt="Climbing at an indoor climbing wall"><img src="outdoor-pursuits-hike.png" alt="Hiking through a forest with the Outdoor Pursuits Club"><img src="outdoor-pursuits-river.png" alt="Standing beside a river during an Outdoor Pursuits Club outing"></div></article>
+  </div>
+  <h3 class="grp">Hackathons</h3>
+  <div class="grid two">
+    <article class="card"><h3>Whopathon</h3><p class="sub">My first hackathon</p><p>We got a visit from Venture, who hosted a Whopathon to introduce us to the Whop tool and challenge us to be creative and innovative under pressure. This was my first hackathon and it was a huge learning curve. We had under two hours to build a product and pitch it.</p><p>Although I didn’t pitch, I learnt a lot about building with AI and innovating on the spot, and watching other students pitch their amazing ideas inspired me to do better in future.</p><div class="ev evidence-gallery" aria-label="Evidence from the Whopathon"><img src="whopathon.png" alt="Students gathered during the Whopathon hackathon"></div></article>
+    <article class="card"><h3>Tines hackathon</h3><p class="sub">Building with Tines AI tools</p><p>The day began with talks from the company:</p><ul><li>Past ISE students Conor and Eoghan gave an introduction to the history of Tines.</li><li>Conor spoke about how Tines adapted to the massive change AI brought about.</li><li>Eoghan spoke about what it’s like to work at Tines and mentioned its principles of Simplicity, Speed and Soundness. Both spoke about their residencies.</li><li>We then got a call from Nico and Seamus, senior software engineers who are heavily involved in the residency interviews for Tines. They highlighted the importance of speed and shipping fast, said they work in an agile way that prioritises customers and client closeness, and said feedback is core to their innovation policy.</li></ul><p>Later in the day we were given three problem statements, asked to form groups, and challenged to build a solution using Tines AI tools. After the Whopathon I approached this hackathon with a lot more confidence. My team and I built an efficient event management tool for organisers, to help streamline selling tickets and keeping track of attendees and budget targets.</p><p>I was proud of the work we pitched, and I enjoyed working in a group rather than individually as in the Whop hackathon. I learnt a lot about time management, and about the essence of a hackathon: not to obsess over minute details, but to build a testable prototype that contains the main features, and hopefully to win and expand it further.</p><div class="ev evidence-gallery" aria-label="Evidence from the Tines hackathon"><img src="tines-talk.png" alt="Tines and ISE presentation during the hackathon"><img src="tines-video-call.png" alt="Students taking part in a video call during the Tines event"><img src="tines-hackathon-team.png" alt="Students collaborating during the Tines hackathon"><img src="tines-demo.png" alt="Flourish presenting a Tines hackathon demo"></div></article>
+  </div>
+</section>
+
+<section id="development">
+  <span class="tag">How I Developed This Year</span><h2>Growth in skills and practice</h2>
+  <div class="grid two">
+    <article class="card"><h3>Assignment Toolkit</h3>
+      <dl class="sit"><dt>Situation</dt><dd>I completed the Assignment Toolkit and achieved 71.43%.</dd><dt>Application</dt><dd>I have applied the toolkit’s approach to my assignments since, including this portfolio, where I focused on reflection and evidence rather than description alone.</dd><dt>Next step</dt><dd>Build on 71.43% by planning each assignment earlier and using feedback to aim for a higher grade.</dd></dl>
+      <div class="ev evidence-gallery" aria-label="Assignment Toolkit result"><img src="assignment-toolkit-result.png" alt="Assignment Toolkit quiz result showing an overall grade of 20 out of 28, or 71.43 percent"></div></article>
+    <article class="card"><h3>Technical projects</h3>
+      <dl class="sit"><dt>Situation</dt><dd>Alongside my modules I built BookMarks, an online book shelving app in Astro, deployed on AWS with Supabase authentication and database, and a custom React CMS with a private Dev Mode for editing and publishing my portfolio.</dd><dt>Learning</dt><dd>How front end, authentication, databases and deployment fit together, and how a draft and publish workflow keeps changes safe.</dd><dt>Application</dt><dd>The CMS lets me edit and publish my own portfolio content, and the same skills supported my front-end work on Roboware.</dd><dt>Next step</dt><dd>Strengthen my DevOps practice by automating testing and deployment with GitHub Actions and containerising projects with Docker.</dd></dl>
+      <p class="ev">Evidence: <a class="rl" href="https://github.com/Flo234457/BookMarks" rel="noopener">BookMarks repo</a> · <a class="rl" href="https://github.com/Flo234457/My-Portfolio" rel="noopener">Portfolio CMS repo</a></p></article>
+    <article class="card"><h3>Team-based learning</h3>
+      <dl class="sit"><dt>Situation</dt><dd>Through the Effectively Building Software with Others module, the first ISE group project, Roboware and two hackathons, I worked in teams to deliver software.</dd><dt>Learning</dt><dd>Good teamwork needs everyone heard, regular updates and honest accountability, and in a hackathon the aim is a testable prototype, not perfection. My Roboware mistake taught me to read the README and build instructions before pushing code.</dd><dt>Application</dt><dd>I now invite input from every team member, keep the team up to speed and read the documentation before I push.</dd><dt>Next step</dt><dd>Take on a larger team responsibility, such as leading a feature or sprint, ahead of my residency.</dd></dl>
+      </article>
+    <article class="card"><h3>Workshops and mentoring</h3>
+      <dl class="sit"><dt>Situation</dt><dd>I attended an AI workshop at Dell and have weekly sessions with my Dell STEM Aspire mentor.</dd><dt>Learning</dt><dd>How AI generates content and is trained, why good prompts matter, and how to approach workplace problem solving and career progression.</dd><dt>Application</dt><dd>I use AI to debug and refine code and keep the decisions my own.</dd><dt>Next step</dt><dd>Complete the mentoring programme in April and keep building my prompt engineering skills.</dd></dl>
+  </div>
+</section>
+
+<section id="next">
+  <span class="tag">Where Am I Going Next?</span><h2>My plan for the next 12 months</h2>
+  
+  <p class="lead">My professional identity has moved from “a student who enjoys building software” towards an engineer who wants to work directly with the people the software is for. Dell, the hackathons, my class rep work and Brian Flynn’s talk all pointed the same way: the technology matters, but so do the customer, the team and the problem. I want employers to see someone reliable, curious and honest, who ships working prototypes, communicates clearly and cares about social impact. I still need to develop my DevOps depth, my confidence pitching ideas (I did not pitch at the Whopathon) and my academic results beyond the 71.43% I achieved in the Assignment Toolkit.</p>
+  <div class="grid two">
+    <article class="card"><h3>Goal 1: Secure a residency</h3><dl class="sit"><dt>Why it matters</dt><dd>Residencies are the most direct route into industry, and Dell and Tines have shown me how their teams work.</dd><dt>Actions</dt><dd>Complete my Dell mentoring until April, ask my mentor and Tines contacts for feedback on my CV and portfolio, apply when applications open, and practise interviews around speed, shipping fast and customer focus.</dd><dt>Target date</dt><dd>CV and portfolio reviewed by my mentor by April 2027.</dd></dl></article>
+    <article class="card"><h3>Goal 2: Build a project for real users</h3><dl class="sit"><dt>Why it matters</dt><dd>It lets me practise the customer-facing, problem-solving work of a Forward Deployed Engineer.</dd><dt>Actions</dt><dd>Choose one project, such as Whistleblower, Dagba or BookMarks, get feedback from at least three real users and improve it based on what they say.</dd><dt>Target date</dt><dd>June 2027.</dd></dl></article>
+    <article class="card"><h3>Goal 3: Strengthen DevOps and cloud skills</h3><dl class="sit"><dt>Why it matters</dt><dd>DevOps is a core part of my profile, and automation and cloud skills are in demand.</dd><dt>Actions</dt><dd>Containerise one project with Docker, automate testing and deployment with GitHub Actions, and work towards an entry-level AWS certification.</dd><dt>Target date</dt><dd>September 2027.</dd></dl></article>
+    <article class="card"><h3>Goal 4: Grow my network and visibility</h3><dl class="sit"><dt>Why it matters</dt><dd>Connections gave me access to Dell, Tines and my mentor, and I want to keep that going.</dd><dt>Actions</dt><dd>Connect on LinkedIn with every speaker and contact I met this year, post about one project or event each month, and attend at least one industry event each semester.</dd><dt>Target date</dt><dd>Start in January 2027 and review in December 2027.</dd></dl></article>
+  </div>
+  <h3 class="grp">Reading &amp; resource list</h3>
+  <ol class="goals">
+    <li><strong>The Pragmatic Programmer</strong> (Hunt &amp; Thomas): practical habits for writing simple, maintainable code.</li>
+    <li><strong>A Philosophy of Software Design</strong> (Ousterhout): reducing complexity, which supports my KISS principle.</li>
+    <li><strong>The Phoenix Project</strong> (Kim, Behr &amp; Spafford): a novel that explains DevOps culture.</li>
+    <li><strong>The Pragmatic Engineer</strong> newsletter: how engineering teams and careers work in industry.</li>
+    <li><strong>Syntax</strong> podcast: current web development tools and trends.</li>
+    <li><strong>AWS Skill Builder</strong>: structured cloud training towards a certification.</li>
+    <li><strong>Docker and GitHub Actions documentation</strong>: hands-on learning for my DevOps goal.</li>
+    <li><strong>The Tines blog</strong>: how a residency employer thinks about speed, simplicity and soundness.</li>
+  </ol>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <div><h2>Let’s connect</h2><p><a href="https://www.linkedin.com/in/flourisholushola/" rel="noopener">LinkedIn</a> · <a href="mailto:temitopeflourish4@gmail.com">temitopeflourish4@gmail.com</a> · <a href="https://github.com/Flo234457" rel="noopener">GitHub</a> · <a href="/_blob/f204fe6b057e597b234f7fb111914f16" target="_blank" rel="noopener">CV</a></p></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+var L=[].slice.call(document.querySelectorAll('nav a'));
+function sp(){var cur=L[0];L.forEach(function(a){var e=document.querySelector(a.getAttribute('href'));if(e&&e.getBoundingClientRect().top<window.innerHeight*.4)cur=a});L.forEach(function(a){a.classList.toggle('on',a===cur)})}
+addEventListener('scroll',sp,{passive:true});
+})();
+</script>
+</body>
+</html>
